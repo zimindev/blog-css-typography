@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-variable.woff2") format("woff2");
+  font-weight: 100 900; /* a variable font */
+  font-display: swap;   /* show text before the font loads */
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+}
