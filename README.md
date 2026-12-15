@@ -6,6 +6,8 @@
 
 📖 Read on the blog: [blog.zimin.dev/css-typography-readable-text](https://blog.zimin.dev/css-typography-readable-text/)
 
+▶️ Live demo: [zimindev.github.io/blog-css-typography](https://zimindev.github.io/blog-css-typography/)
+
 Hi, friends! Most of any website is text. A few CSS properties turn a tiring page into one that is pleasant to read.
 
 ## A solid base
